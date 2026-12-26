@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "software-factory",
+  "displayName": "Software Factory",
+  "version": "0.1.6",
+  "description": "The Missions software factory: agents, skills, scorers, and automations.",
+  "license": "MIT",
+  "extensions": {
+    "to.missions": {
+      "formatVersion": 1,
+      "engine": ">=0.1.1 <0.2.0"
+    }
+  }
+}

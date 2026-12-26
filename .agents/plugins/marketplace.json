@@ -1,0 +1,21 @@
+{
+  "name": "missions",
+  "interface": {
+    "displayName": "Missions"
+  },
+  "plugins": [
+    {
+      "name": "software-factory",
+      "description": "Take a change from triage through implementation, independent review and pull request feedback.",
+      "category": "Developer Tools",
+      "source": {
+        "source": "local",
+        "path": "./plugins/software-factory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}
