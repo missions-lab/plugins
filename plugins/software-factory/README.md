@@ -1,12 +1,12 @@
 # Missions software factory
 
 Software Factory is the default base plugin for Missions. Its root `plugin.json`
-follows [Agent Plugins 1.1](https://agent-plugins.org/specification). Any
+follows [Agent Plugins 1.0](https://github.com/agentplugins/agent-plugins-spec/blob/main/spec/1.0.0.md). Any
 compatible client can use the methods in `skills/`. The `to.missions` extension
 supplies the coordinator, workers, role procedures, automations and scorers. Its
 `formatVersion` selects the reader and `engine` specifies the compatible
 Missions versions. The
-[marketplace index](../../.agents/plugins/marketplace.json) points at this
+[marketplace index](../../.claude-plugin/marketplace.json) points at this
 directory.
 
 Administrators can review the plugin in **Plugins → Browse** and confirm

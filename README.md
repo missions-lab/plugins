@@ -1,7 +1,7 @@
 # Missions plugins
 
 This is the default plugin marketplace for [Missions](https://missions.to).
-The [catalog](.agents/plugins/marketplace.json) lists plugins in this repository.
+The [catalog](.claude-plugin/marketplace.json) lists plugins in this repository.
 
 ## Software Factory
 
@@ -24,7 +24,7 @@ new releases. Existing chats keep the revision they started with.
    coordinator in `to.missions/agents/coordinator/AGENT.md`. See the
    [Software Factory manifest](plugins/software-factory/plugin.json) and
    [role definitions](plugins/software-factory/to.missions/agents).
-4. Add an entry to [marketplace.json](.agents/plugins/marketplace.json).
+4. Add an entry to [marketplace.json](.claude-plugin/marketplace.json).
    Use a unique name and a path relative to the repository root.
 5. Publish the files and index together. Missions reads each relative entry
    at the same commit as the index.
