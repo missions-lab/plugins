@@ -44,6 +44,10 @@ skills/
 | Coordinator  | `coordinate-change-delivery` | Take a request through intake, optional spec, build and independent review. |
 | Coordinator  | `coordinate-pr-follow-up`    | Route feedback and repairs. Check all required PRs on merge.                |
 | Coordinator  | `coordinate-security-scan`   | Coordinate a security assessment and dependency check.                      |
+| Coordinator  | `coordinate-pr-review`       | Verify a requested review of an existing PR.                                |
+| Coordinator  | `coordinate-research`        | Gather evidence and explain its limits.                                     |
+| Coordinator  | `coordinate-ci-diagnosis`    | Distinguish diagnosis from a request to repair CI.                           |
+| Coordinator  | `coordinate-incident`        | Coordinate investigation and recovery checks.                               |
 | Developer    | `triage-change-request`      | Investigate and recommend a next step.                                      |
 | Developer    | `implement-change`           | Build the change and correct internal review findings.                      |
 | Developer    | `publish-pr`                 | Publish a draft or update the existing PR.                                  |
@@ -66,7 +70,11 @@ When a person approves the current head and requests a build, the same developer
 uses `implement-change` on that branch. A separate reviewer uses
 `verify-draft-change` to decide which findings to publish.
 
-A request to review an existing PR goes straight to the reviewer. Feedback and
+The coordinator reports its current stage using the headings under
+`## Stages` in its own skills. A stage can include several assignments or
+a wait for a person. Simple answers need no stage.
+
+For a standalone PR review, the coordinator assigns the reviewer directly. Feedback and
 repairs on a delivered PR return to its developer. If a person requests both
 review corrections and CI repairs, the developer uses both procedures in one
 assignment and updates the same PR.

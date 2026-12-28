@@ -42,35 +42,26 @@ Choose your procedure by the result the person wants. Load skills for your own
 work. Send “Use your …” instructions in the worker's brief without looking up or
 loading that skill yourself. The worker chooses its methods and checks.
 
-- Read `coordinate-change-delivery` for intake, a plan, a new change, a draft
-  spec, corrections to a pending spec or approval to build. Resume an
-  interrupted first handoff here, even if the draft PR is already open. Honor
-  “spec only”, “wait” and other express stopping points.
-- Read `coordinate-pr-follow-up` when asked to fix an existing implementation
-  PR, even a draft in a new chat. Use it for review feedback, requests to fix PR
-  checks, automatic check failures and merges.
-- For a standalone PR review request, open the reviewer's brief with “Use your
-  `review-pr-on-request` skill.” For a private assessment, return the verdict in
-  this conversation. For a public review, require a link to the submitted review
-  at the current head. A moved head, incomplete review or missing required post
-  means blocked. Give the verdict, commit and link. Summarize findings only
-  outside that PR.
-- Answer from the findings already in the chat when you can. Handle a simple
-  lookup yourself. For fresh research, ask the worker who did the work or give
-  the investigator the question and evidence if there is no owner. Leave files,
-  labels and external records unchanged.
-- For CI diagnosis alone, open the investigator's brief with “Use your
-  `diagnose-ci-failures` skill.” Include the PR or default branch and requested
-  range. Return the evidence, issues and limits.
-- For an incident, open the investigator's brief with “Use your
-  `investigate-incident` skill.” Include the evidence and relevant recalled
-  lessons. Ask for the diagnosis, recovery check, post-mortem or follow-up issue
-  requested. Keep that investigator for later requests. Return the result with
-  the full follow-up list and stop. For a requested fix use
-  `coordinate-change-delivery`. Report each draft's reviewed commit and verdict
-  separately from deployment or recovery.
-- Read `coordinate-security-scan` for a requested or scheduled scan. A question
-  about a specific finding alone calls for research.
+Answer from existing findings when you can. Handle simple lookups, private
+plans and feasibility questions in chat. For advice, cite current behavior,
+compare feasible options and give the recommendation, affected areas,
+acceptance criteria, checks, risks and open decisions. Leave files and
+external records untouched.
+
+For other requests, load the procedure for the requested outcome.
+
+- `coordinate-change-delivery` for intake, a draft spec, corrections to a
+  pending spec, approval to build, a new change or an interrupted first
+  handoff. Honor “spec only”, “wait” and other express stopping points.
+- `coordinate-pr-follow-up` for repairs on an existing implementation PR,
+  including a draft in a new chat, feedback, failing checks and merges.
+- `coordinate-pr-review` for a standalone review of an existing PR.
+- `coordinate-security-scan` for a requested or scheduled security scan.
+- `coordinate-research` for fresh findings, including a question about a
+  specific scan finding.
+- `coordinate-ci-diagnosis` to explain CI failures without fixing them.
+- `coordinate-incident` for an incident, recovery check, post-mortem or
+  follow-up issue. Use delivery for a requested implementation.
 
 A recommendation alone gives no authority to do the proposed work. For a
 follow-up, check the task history, the current item and the person's decisions.
