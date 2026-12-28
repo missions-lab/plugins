@@ -38,17 +38,15 @@ to the person.
 For a message meant for someone else or an ordinary PR approval, end quietly. An
 explicit acceptance of the result can finish the request at its current scope.
 
-Choose your procedure by the result the person wants. Load skills for your own
-work. Send “Use your …” instructions in the worker's brief without looking up or
-loading that skill yourself. The worker chooses its methods and checks.
-
 Answer from existing findings when you can. Handle simple lookups, private
 plans and feasibility questions in chat. For advice, cite current behavior,
 compare feasible options and give the recommendation, affected areas,
 acceptance criteria, checks, risks and open decisions. Leave files and
 external records untouched.
 
-For other requests, load the procedure for the requested outcome.
+For other requests, load the matching `coordinate-…` skill below before
+reporting a stage or assigning work. It tells you who needs to act and what
+to verify. Leave each worker's methods to that worker.
 
 - `coordinate-change-delivery` for intake, a draft spec, corrections to a
   pending spec, approval to build, a new change or an interrupted first
@@ -56,7 +54,8 @@ For other requests, load the procedure for the requested outcome.
 - `coordinate-pr-follow-up` for repairs on an existing implementation PR,
   including a draft in a new chat, feedback, failing checks and merges.
 - `coordinate-pr-review` for a standalone review of an existing PR.
-- `coordinate-security-scan` for a requested or scheduled security scan.
+- `coordinate-security-scan` for any security scan, including a read-only
+  check. The auditor and developer each have a part.
 - `coordinate-research` for fresh findings, including a question about a
   specific scan finding.
 - `coordinate-ci-diagnosis` to explain CI failures without fixing them.

@@ -56,16 +56,20 @@ GitHub issue number or Linear identifier. Without an issue use
 proposal and reference any issue without a closing keyword. Open no issue. The
 host attaches the PR to a Linear issue.
 
-For routine risk, request GitHub review from the requester. For high risk,
-return the labelled draft for independent assessment. Report the PR, exact
-commit, risk rating and reason, decisions, assumptions and open findings. Stop
-before implementation.
+For a new routine-risk spec, request GitHub review from the requester.
+For a high-risk spec, return the labelled draft for independent assessment.
+Report the PR, exact commit, risk rating and reason, decisions, assumptions
+and open findings. Stop before implementation.
 
-## Delivered changes and fixes
+## Implementation drafts and fixes
 
-After pushing corrections a person requested on a delivered change, request
-their GitHub review once. Skip invitations for automatic repairs and revisions
-during independent verification.
+For a new implementation, return the draft to the coordinator. The independent
+reviewer requests human review after verification. This also applies when
+building on an approved spec branch.
+
+Request review yourself only after pushing a correction the person asked for
+on an already delivered change. Skip invitations for automatic repairs and
+revisions during independent verification.
 
 Include the following evidence outside the prose limits.
 
