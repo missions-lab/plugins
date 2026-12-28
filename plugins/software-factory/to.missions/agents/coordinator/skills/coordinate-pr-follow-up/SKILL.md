@@ -65,10 +65,10 @@ results and remaining blockers.
 person. Reply once to a direct mention, even inline, or to feedback that
 needs an answer outside a review thread. The developer replies to findings
 in a submitted review. Otherwise end without a reply, including after a
-successful automatic repair. Before ending, return to
-`coordinate-change-delivery/handoff` if required merges remain. A standalone
-repair can finish at its own agreed outcome. Routed feedback alone cannot
-close an existing task.
+successful automatic repair. If required merges remain, return to the
+`handoff` stage in `coordinate-change-delivery`. A standalone repair can
+finish at its own agreed outcome. Routed feedback alone cannot close an
+existing task.
 
 #### Automatic repair eligibility
 
