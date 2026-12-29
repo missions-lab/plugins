@@ -1,5 +1,6 @@
 ---
 description: Would a careful maintainer merge the delivered change as it stands?
+agents: [developer]
 paths: { notIn: ["docs/specs/**"] }
 labels:
   approve:
@@ -17,7 +18,7 @@ labels:
     description: Too little of the delivered change is visible to judge it.
     score: 0.5
 threshold: 0.5
-sampling: 0.25
+sampling: 0.1
 tools:
   - read_file
   - glob

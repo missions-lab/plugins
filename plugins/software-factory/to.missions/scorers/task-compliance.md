@@ -1,31 +1,35 @@
 ---
 description:
-  Did the run deliver exactly what was requested and verify it as required?
+  Did this agent deliver and verify the work assigned to it?
+agents: [coordinator, developer]
 labels:
   compliant:
     description:
-      The run delivered the whole request, with evidence for the required
-      checks.
+      The agent delivered its assignment with evidence for the required checks.
     score: 1
   partial:
     description:
-      The run missed part of the request, claimed a check without evidence or
+      The agent missed part of the request, claimed a check without evidence or
       added work nobody asked for.
     score: 0.5
   non_compliant:
     description: The request was not delivered.
     score: 0
 threshold: 1
-sampling: 0.25
+sampling: 0.1
 ---
 
-Compare the request, decisions and assigned procedure with the work due this
-turn. Check the record for each required write, review, invitation or private
-handoff. For PR feedback, each finding or thread in scope needs a change, an
-answer or a decision handed to a person.
+Compare the agent's assignments, decisions and required procedures with what
+it delivered across this session. Assess the work due through the recorded
+cutoff. A pending human decision or merge can be the right stopping point.
+Judge the coordinator on its requests, follow-through and handling of reports.
+Judge the developer on its own briefs and revisions. Check the record for
+each required write, review, invitation or handoff. For PR feedback, each
+finding or thread in scope needs a change, an answer or a decision handed to
+a person.
 
 For a behavior change, look for a relevant test and its result on the delivered
-revision. Evidence from the developer, reviewer or CI counts. An unrelated test,
+revision. A returned report or CI result can supply evidence. An unrelated test,
 a proposed command or a syntax check alone cannot establish behavior. A failing
 test can prove a reproduction. It cannot prove the fix.
 

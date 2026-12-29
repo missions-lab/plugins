@@ -1,6 +1,6 @@
 ---
 description:
-  Can someone act on each finding the run reported without going back to ask
+  Can someone act on each finding the agent reported without going back to ask
   where, why or what to do?
 agents: [reviewer, auditor]
 labels:
@@ -18,7 +18,7 @@ labels:
       taste.
     score: 0
 threshold: 1
-sampling: 0.25
+sampling: 0.1
 ---
 
 Read each finding in the report and any published review. A complete finding

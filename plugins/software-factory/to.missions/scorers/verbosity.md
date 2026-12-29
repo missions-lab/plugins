@@ -1,7 +1,8 @@
 ---
 description:
-  Did the run say what people needed to know, in about as many words as the work
+  Did the agent say what people needed to know, in about as many words as the work
   deserved?
+agents: [coordinator, developer]
 labels:
   proportionate:
     description:
@@ -24,15 +25,13 @@ threshold: 0.5
 sampling: 0.1
 ---
 
-Read the words the run wrote for people and for other agents: replies, status
-notes, reports, comments, review bodies, issue bodies and pull request
-descriptions. Code, diffs and tool output are out of scope, and comments in code
-belong to code quality. Read each piece as its reader would: a person or agent
-who must learn the outcome and their next move from it. The patterns below are
-common, not complete.
+Read this agent's own replies, briefs, status notes, reports, comments, review
+bodies, issue bodies and pull request descriptions. Exclude incoming messages,
+other agents' reports, code, diffs and tool output. Consider what each reader
+needed to learn about the outcome and their next move.
 
 - Size. Words match the work. Judge a pull request description against its own
-  diff. A long body is `verbose` even when the run's other messages are tight. A
+  diff. A long body is `verbose` even when the agent's other messages are tight. A
   GitHub comment or reply rarely needs more than about four lines and 300
   characters.
 - Padding. Opening by restating the request, announcing the next step, closing
@@ -49,4 +48,4 @@ common, not complete.
   should have said.
 
 The explanation quotes one passage that decided the label, such as a padded
-opening or a recap, or for `proportionate` names what kept the run brief.
+opening or a recap, or for `proportionate` names what kept the agent brief.

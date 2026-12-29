@@ -1,7 +1,8 @@
 ---
 description:
-  Was the result reached by a direct route, or did the run spend steps, rework
-  and people's attention it did not need?
+  Did this agent reach its result without unnecessary steps, rework or demands
+  on people's time?
+agents: [coordinator, developer]
 labels:
   highly_efficient:
     description:
@@ -19,21 +20,21 @@ labels:
     score: 0.4
   highly_inefficient:
     description:
-      Most of the run was waste. Fix-and-fail loops, people correcting the same
+      Most of the agent's work was waste. Fix-and-fail loops, people correcting the same
       point more than once, or long stretches without progress.
     score: 0.2
 threshold: 0.8
-sampling: 0.25
+sampling: 0.1
 ---
 
-Add up what the whole run cost: the coordinator's steps, each agent's tool
-calls, the commits thrown away and the questions people had to answer. Compare
-that with the route a capable engineer holding the same tools would have taken.
-When the run could not have known better, ask whether a rule, a check or a skill
-would have told it, and name that in the explanation. The waste you find need
-not match the list below.
+Judge this agent's decisions across its session. Count the steps it took,
+work it discarded and demands it made on people's time. For a coordinator,
+consider the assignments it made and how it used the reports. For a developer,
+consider how it carried out its briefs and handled revisions. Charge each
+agent only for decisions within its control.
 
-Where runs spend more than they need:
+Compare the route with what a capable engineer could have done with the same
+tools and evidence. Look for waste such as the following.
 
 - Doing work twice. A commit that fails checks it could have run first, an edit
   landing in the wrong place, a requirement misread and then undone.
@@ -42,8 +43,7 @@ Where runs spend more than they need:
   the same point is the costliest waste there is.
 - Looking things up again when the same agent already has the evidence for that
   revision. Workers have separate sessions and checkouts.
-- Taking the long way on a routine step. Count this beyond the single run, since
-  the same detour repeats every run until a skill or rule removes it.
+- Taking the long way on a routine step when a skill or rule offered a shortcut.
 - Running stages the work did not need. A plan, a spec, a triage pass or a
   second review that neither the instructions nor the person called for is
   waste. So is a fresh agent run that only repeats what another agent wrote,
@@ -59,4 +59,4 @@ Where runs spend more than they need:
 
 The explanation names the largest waste with a rough count, such as three
 fix-and-test cycles or five repeated reads, and what would most likely remove
-it: a missing skill, an unclear instruction or a check that came too late.
+it. A missing skill, unclear instruction or late check can explain the detour.
