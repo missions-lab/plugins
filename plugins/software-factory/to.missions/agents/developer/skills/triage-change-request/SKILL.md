@@ -48,7 +48,7 @@ Use `duplicate` for a confirmed match and `needs-info` for open questions.
 Remove `needs-info` once answered. Apply `triaged` only with no open questions.
 
 Report the request, findings, size, decisions, label changes and recommended
-next step with its reason. Return questions to the coordinator.
+next step with its reason. Return questions to the lead.
 
 ## Findings comment
 

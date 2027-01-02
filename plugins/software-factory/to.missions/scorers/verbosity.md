@@ -2,7 +2,7 @@
 description:
   Did the agent say what people needed to know, in about as many words as the work
   deserved?
-agents: [coordinator, developer]
+agents: [lead, developer]
 labels:
   proportionate:
     description:

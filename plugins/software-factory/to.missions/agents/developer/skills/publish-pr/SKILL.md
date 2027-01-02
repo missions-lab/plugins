@@ -47,7 +47,7 @@ deployment configuration, concurrency and effects a revert cannot undo are high
 risk at any size. Other changes are routine. Flag uncertainty.
 
 For a correction, reread the committed spec and current PR comments. Update the
-same file on the same PR. Return the new commit to the coordinator and stop
+same file on the same PR. Return the new commit to the lead and stop
 before requesting review.
 
 For a new proposal, commit only `docs/specs/<issue>-<short-slug>.md`, using the
@@ -63,7 +63,7 @@ and open findings. Stop before implementation.
 
 ## Implementation drafts and fixes
 
-For a new implementation, return the draft to the coordinator. The independent
+For a new implementation, return the draft to the lead. The independent
 reviewer requests human review after verification. This also applies when
 building on an approved spec branch.
 

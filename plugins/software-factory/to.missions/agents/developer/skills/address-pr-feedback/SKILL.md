@@ -16,7 +16,7 @@ If the person also requested a check repair, use `fix-pr-checks` before
 publishing the combined corrections.
 
 Return answers to direct mentions, even inline, and to comments without an
-inline thread in your report. The coordinator sends those replies.
+inline thread in your report. The lead sends those replies.
 
 For inline findings bundled in a submitted review, publish the outcome and
 evidence in each addressed thread, even when no push is needed. For a pushed

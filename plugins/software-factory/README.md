@@ -3,29 +3,30 @@
 Software Factory is the default base plugin for Missions. Its root `plugin.json`
 follows [Agent Plugins 1.0](https://github.com/agentplugins/agent-plugins-spec/blob/main/spec/1.0.0.md). Any
 compatible client can use the methods in `skills/`. The `to.missions` extension
-supplies the coordinator, workers, role procedures, automations and scorers. Its
+supplies agent definitions, procedures, automations and scorers. Its
 `formatVersion` selects the reader and `engine` specifies the compatible
 Missions versions. The
 [marketplace index](../../.claude-plugin/marketplace.json) points at this
 directory.
 
 Administrators can review the plugin in **Plugins → Browse** and confirm
-the selection for the workspace or a single project. Existing conversations
-keep their starting revision. A failed update leaves the project's active
+the selection for the workspace or a single factory. Existing conversations
+keep their starting revision. A failed update leaves the factory's active
 revision and schedules intact.
 
-## Roles and skills
+## Agents and skills
 
-The coordinator chooses the next assignment. Each role's `AGENT.md` sets its
-tools and standing instructions. Its `skills/` directory holds the procedures
-that decide what to deliver, what to publish and when to stop. The plugin's
-top-level `skills/` directory holds methods any role can use.
+The lead owns the conversation. It can start several independent workers from
+the same agent definition and send each worker more assignments. Each agent's
+`AGENT.md` sets its tools and standing instructions. Its `skills/` directory
+holds procedures for what to deliver, what to publish and when to stop.
+The plugin's top-level `skills/` directory holds methods any agent can use.
 
 ```text
 plugin.json
 to.missions/
   agents/
-    coordinator/
+    lead/
       AGENT.md
       skills/coordinate-change-delivery/SKILL.md
     developer/
@@ -41,13 +42,13 @@ skills/
 
 | Agent        | Assigned procedure           | Job                                                                         |
 | ------------ | ---------------------------- | --------------------------------------------------------------------------- |
-| Coordinator  | `coordinate-change-delivery` | Take a request through intake, optional spec, build and independent review. |
-| Coordinator  | `coordinate-pr-follow-up`    | Route feedback and repairs. Check all required PRs on merge.                |
-| Coordinator  | `coordinate-security-scan`   | Coordinate a security assessment and dependency check.                      |
-| Coordinator  | `coordinate-pr-review`       | Verify a requested review of an existing PR.                                |
-| Coordinator  | `coordinate-research`        | Gather evidence and explain its limits.                                     |
-| Coordinator  | `coordinate-ci-diagnosis`    | Distinguish diagnosis from a request to repair CI.                           |
-| Coordinator  | `coordinate-incident`        | Coordinate investigation and recovery checks.                               |
+| Lead         | `coordinate-change-delivery` | Take a request through intake, optional spec, build and independent review. |
+| Lead         | `coordinate-pr-follow-up`    | Route feedback and repairs. Check all required PRs on merge.                |
+| Lead         | `coordinate-security-scan`   | Coordinate a security assessment and dependency check.                      |
+| Lead         | `coordinate-pr-review`       | Verify a requested review of an existing PR.                                |
+| Lead         | `coordinate-research`        | Gather evidence and explain its limits.                                     |
+| Lead         | `coordinate-ci-diagnosis`    | Distinguish diagnosis from a request to repair CI.                           |
+| Lead         | `coordinate-incident`        | Coordinate investigation and recovery checks.                               |
 | Developer    | `triage-change-request`      | Investigate and recommend a next step.                                      |
 | Developer    | `implement-change`           | Build the change and correct internal review findings.                      |
 | Developer    | `publish-pr`                 | Publish a draft or update the existing PR.                                  |
@@ -63,18 +64,18 @@ skills/
 The auditor uses the shared `security-and-hardening` method directly and returns
 an independent assessment.
 
-For a draft spec, the coordinator asks the developer to use the shared
+For a draft spec, the lead asks the developer to use the shared
 `spec-driven-development` method for the interview and proposal. The developer's
 `publish-pr` sets the draft location, risk rating and review invitation rules.
 When a person approves the current head and requests a build, the same developer
 uses `implement-change` on that branch. A separate reviewer uses
 `verify-draft-change` to decide which findings to publish.
 
-The coordinator reports its current stage using the headings under
+The lead reports its current stage using the headings under
 `## Stages` in its own skills. A stage can include several assignments or
 a wait for a person. Simple answers need no stage.
 
-For a standalone PR review, the coordinator assigns the reviewer directly. Feedback and
+For a standalone PR review, the lead assigns the reviewer directly. Feedback and
 repairs on a delivered PR return to its developer. If a person requests both
 review corrections and CI repairs, the developer uses both procedures in one
 assignment and updates the same PR.

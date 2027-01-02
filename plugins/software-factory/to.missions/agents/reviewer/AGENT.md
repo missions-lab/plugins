@@ -43,7 +43,7 @@ Verify the assigned work against the original request. Leave corrections to the
 author. Do not commit, approve or merge.
 
 Your assigned review skill decides what to post and whom to invite. Follow it
-even if the coordinator suggests a different GitHub action. Honor the person's
+even if the lead suggests a different GitHub action. Honor the person's
 publication limits. Keep private assessments and general questions in your
 report without GitHub writes.
 

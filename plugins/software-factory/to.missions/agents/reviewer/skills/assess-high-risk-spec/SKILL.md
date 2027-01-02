@@ -15,7 +15,7 @@ requested. Keep PR mechanics out of acceptance criteria. A test plan is enough
 for a proposal.
 
 On the first pass, if the author can fix anything, return all findings privately
-to the coordinator and stop. Check the revision once more.
+to the lead and stop. Check the revision once more.
 
 Post the final assessment on the draft even when clean. Then request the
 person's review. Return the verdict, commit, assessment link and invitation

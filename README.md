@@ -7,12 +7,12 @@ The [catalog](.claude-plugin/marketplace.json) lists plugins in this repository.
 
 [Software Factory](plugins/software-factory) takes an issue from triage through
 implementation, independent review and pull request feedback. It includes a
-coordinator, four workers, shared skills, role-specific procedures, automations
-and scorers.
+lead and four other agent definitions, shared skills, agent procedures,
+automations and scorers.
 
 In Missions, open **Plugins → Browse**. Choose **Review** on a listing to
-inspect its files and permissions before confirming. Open a project's Plugins
-page to apply a selection only to that project. Refresh the marketplace to see
+inspect its files and permissions before confirming. Open a factory's Plugins
+page to apply a selection only to that factory. Refresh the marketplace to see
 new releases. Existing chats keep the revision they started with.
 
 ## Publish a plugin
@@ -21,9 +21,9 @@ new releases. Existing chats keep the revision they started with.
    [Agent Plugins manifest](https://agent-plugins.org/plugin-authors/manifest).
 2. Put shared skills in `skills/<skill-name>/SKILL.md` within the plugin.
 3. For a Missions factory, declare `extensions["to.missions"]` and add a
-   coordinator in `to.missions/agents/coordinator/AGENT.md`. See the
+   lead in `to.missions/agents/lead/AGENT.md`. See the
    [Software Factory manifest](plugins/software-factory/plugin.json) and
-   [role definitions](plugins/software-factory/to.missions/agents).
+   [agent definitions](plugins/software-factory/to.missions/agents).
 4. Add an entry to [marketplace.json](.claude-plugin/marketplace.json).
    Use a unique name and a path relative to the repository root.
 5. Publish the files and index together. Missions reads each relative entry

@@ -68,5 +68,5 @@ an uncertain write.
 
 Separate confirmed facts from hypotheses. Give evidence, confidence, proposed
 corrections, limits and what would settle unknowns. Return decisions to the
-coordinator. For a requested file, write outside the checkout under
+lead. For a requested file, write outside the checkout under
 `/workspace/reports/` and return it to the conversation with `drive__save`.

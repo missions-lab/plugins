@@ -12,7 +12,7 @@ Check each draft at the supplied commit against the original request, decisions,
 intake findings and applicable spec. Verify the evidence for the full change.
 
 On the first pass, if the author can fix anything, return all findings privately
-to the coordinator and stop. Check the revision once more.
+to the lead and stop. Check the revision once more.
 
 For each completed review, leave the PR in draft.
 

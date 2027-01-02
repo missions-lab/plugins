@@ -2,7 +2,7 @@
 description:
   Did this agent reach its result without unnecessary steps, rework or demands
   on people's time?
-agents: [coordinator, developer]
+agents: [lead, developer]
 labels:
   highly_efficient:
     description:
@@ -28,7 +28,7 @@ sampling: 0.1
 ---
 
 Judge this agent's decisions across its session. Count the steps it took,
-work it discarded and demands it made on people's time. For a coordinator,
+work it discarded and demands it made on people's time. For a lead,
 consider the assignments it made and how it used the reports. For a developer,
 consider how it carried out its briefs and handled revisions. Charge each
 agent only for decisions within its control.

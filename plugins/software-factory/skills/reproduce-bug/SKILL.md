@@ -18,4 +18,4 @@ separate the defect from unrelated failures.
 
 If the failure is unconfirmed, report what you tried and what evidence is
 missing. A setup failure alone cannot confirm a defect. Ask for a screenshot
-or short recording through the coordinator when that would settle the question.
+or short recording through the lead when that would settle the question.

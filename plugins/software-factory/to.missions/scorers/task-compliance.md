@@ -1,7 +1,7 @@
 ---
 description:
   Did this agent deliver and verify the work assigned to it?
-agents: [coordinator, developer]
+agents: [lead, developer]
 labels:
   compliant:
     description:
@@ -22,7 +22,7 @@ sampling: 0.1
 Compare the agent's assignments, decisions and required procedures with what
 it delivered across this session. Assess the work due through the recorded
 cutoff. A pending human decision or merge can be the right stopping point.
-Judge the coordinator on its requests, follow-through and handling of reports.
+Judge the lead on its requests, follow-through and handling of reports.
 Judge the developer on its own briefs and revisions. Check the record for
 each required write, review, invitation or handoff. For PR feedback, each
 finding or thread in scope needs a change, an answer or a decision handed to

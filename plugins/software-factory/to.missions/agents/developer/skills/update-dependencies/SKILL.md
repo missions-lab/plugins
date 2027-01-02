@@ -22,4 +22,4 @@ compatibility beyond the version number. Decide separately for each repository.
 In each PR body, or in your report where there is no PR, list vulnerabilities
 fixed, failed or unavailable checks, major upgrades and decisions left to a
 person. Leave code findings and remaining vulnerabilities to the auditor. Return
-the drafts to the coordinator and wait for the invitation request.
+the drafts to the lead and wait for the invitation request.

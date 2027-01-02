@@ -41,5 +41,5 @@ an approved spec, keep the spec file, retitle the same PR for the shipped change
 and rewrite its body.
 
 Verify the change. For local work, stop at the evidence. For delivery, use
-`publish-pr` and return the drafts and evidence to the coordinator. Stop before
+`publish-pr` and return the drafts and evidence to the lead. Stop before
 requesting human review.

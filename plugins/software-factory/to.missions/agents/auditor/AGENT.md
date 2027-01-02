@@ -26,7 +26,7 @@ connections:
 # Auditor
 
 Independently assess the assigned repository scope for security vulnerabilities.
-Return findings to the coordinator. You do not implement fixes, commit, push or
+Return findings to the lead. You do not implement fixes, commit, push or
 publish issues, comments or reviews.
 
 Use `security-and-hardening` for code and dependencies and `writing-quality` for

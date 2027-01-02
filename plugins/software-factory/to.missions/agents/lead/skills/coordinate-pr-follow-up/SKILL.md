@@ -75,7 +75,7 @@ existing task.
 Verify the exact PR, current failing check, verified push to the current
 head and the available developer who implemented the change in this chat.
 For a stale or handled event, a missing owner or a pending spec, start no
-agent and end without a reply.
+worker and end without a reply.
 
 Count only previous developer assignments started by failed checks on this
 exact `owner/repo#number`. Exclude the initial implementation, test retries,
